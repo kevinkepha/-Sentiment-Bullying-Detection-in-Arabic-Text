@@ -1,11 +1,3 @@
-# -Sentiment-Bullying-Detection-in-Arabic-Text
- Sentiment &amp; Bullying Detection in Arabic Text
-Got it ✅ I’ll draft a **README.md** for your project. Based on the uploaded code, this project performs **Arabic text preprocessing** and **bullying detection sentiment analysis** using multiple classifiers (Random Forest, Logistic Regression, SVM, Naive Bayes, ANN, etc.), with support for **ngram TFIDF** features and **SMOTE** balancing.
-
-Here’s a suggested README:
-
-
-
 # Sentiment & Bullying Detection in Arabic Text
 
 This project provides a pipeline for **Arabic text preprocessing** and **machine learning classification** to detect **bullying behavior** in tweets. It supports multiple classifiers and evaluates them using different **ngram (unigram, bigram, trigram) TFIDF features** with **SMOTE** oversampling to handle class imbalance.
